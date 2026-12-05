@@ -9,6 +9,10 @@ title: Home
 
   {% if site.google_group.url and site.google_group.url != "" %}
   <a class="button" href="{{ site.google_group.url }}">Join our mailing list</a>
+  {% if site.google_group.email and site.google_group.email != "" %}
+  {% assign subscribe_email = site.google_group.email | replace_first: "@", "+subscribe@" %}
+  <p class="signup-alt">No Google account? Email <a href="mailto:{{ subscribe_email }}?subject=Subscribe">{{ subscribe_email }}</a> and reply to the confirmation email.</p>
+  {% endif %}
   {% else %}
   <p class="notice">Mailing list sign-up coming soon.</p>
   {% endif %}
