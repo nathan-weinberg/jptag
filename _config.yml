@@ -24,8 +24,14 @@ source_url: https://github.com/nathan-weinberg/jptag
 goatcounter: jptag
 
 google_group:
-  # Join/landing page for the Google Group, e.g. https://groups.google.com/g/<group-name>
-  url: "https://groups.google.com/g/jptransportationaction"
+  # The group's About page, e.g. https://groups.google.com/g/<group-name>/about. Use /about
+  # rather than the bare group URL: when conversations are members-only, the bare URL shows
+  # visitors "You don't have permission to access this content", while /about shows the
+  # group description and (once signed in to Google) the "Ask to join group" button.
+  url: "https://groups.google.com/g/jptransportationaction/about"
+  # Group email address. Shown as a fallback for people without a Google account, who can
+  # join by emailing <group>+subscribe@googlegroups.com. Set to "" to hide.
+  email: "jptransportationaction@googlegroups.com"
 
 calendar:
   # ID of a *public* Google Calendar (Calendar settings → Integrate calendar → Calendar ID),

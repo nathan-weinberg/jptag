@@ -8,6 +8,7 @@ Website for the Jamaica Plain Transportation Action Group, built with [Jekyll](h
 | --- | --- |
 | Group name, mission statement | `_config.yml` (`title`, `mission`) |
 | Google Group sign-up link | `_config.yml` → `google_group.url` |
+| Google Group email (for the "+subscribe" fallback) | `_config.yml` → `google_group.email` |
 | Google Calendar | `_config.yml` → `calendar.id`, `calendar.timezone` |
 | Instagram embed (homepage) | `_config.yml` → `instagram_url` |
 | Projects | `_data/projects.yml` (remember to bump `last_updated`) |
